@@ -5,6 +5,16 @@ import re
 import urllib.request
 import zipfile
 import pandas as pd
+import logging
+
+logging.basicConfig(
+    filename="app.log",
+    encoding="utf-8",
+    filemode="a",
+    format="{asctime} - {levelname} - {message}",
+    style="{",
+    datefmt="%Y-%m-%d %H:%M",
+    level=logging.INFO,)
 
 extract_dir = "./sms_spam_data"
 headers = {"User-Agent": "Mozilla/5.0"}
@@ -54,5 +64,8 @@ with urllib.request.urlopen(zip_req) as zip_resp:
           raw_file, sep="\t", header=None, names=["label", "message"]
       )
 
-df.to_csv("data/sms_spam_collection.csv", index=False)
-print(f"Saved {len(df)} rows to sms_spam_collection.csv")
+try:
+    df.to_csv("data/sms_spam_collection.csv", index=False)
+    logging.info(f"Saved {len(df)} rows to sms_spam_collection.csv")
+except Exception:
+    logging.error("csv failed to generate")
