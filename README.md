@@ -4,7 +4,7 @@ This project uses the SMS Spam Collection dataset, introduced by Almeida, T. and
 _Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CC84._
 
 # Note
-This project requires python. If this is not already installed please follow official documentation for installing this: https://www.python.org/downloads/. 
+This project requires python. If this is not already installed please follow official documentation for installing this: https://www.python.org/downloads/.<br> 
 Depending on operating system the below commands may need you to use ```python3``` rather than ```python```.
 
 # Step One - Clone and Set-up Environment
@@ -15,5 +15,5 @@ Depending on operating system the below commands may need you to use ```python3`
 5. ```source .venv/bin/activate```
 6. ```pip install -r requirements.txt```
 
-# Step One - Download dataset
+# Step Two - Download dataset
 1. ```python src/ingest.py```
