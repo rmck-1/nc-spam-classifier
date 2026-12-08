@@ -1,0 +1,2 @@
+This project uses the SMS Spam Collection dataset, introduced by Almeida, T. and Hidalgo, J.
+Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CC84.
