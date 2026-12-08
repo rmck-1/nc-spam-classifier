@@ -3,3 +3,4 @@ __pycache__
 .pytest_cache
 sms_spam_collection.csv
 app.log
+spam_classifier.pkl
